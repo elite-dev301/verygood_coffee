@@ -36,7 +36,7 @@ This project follows **Clean Architecture** principles with clear separation of 
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/elite-dev301/verygood_coffee.git
    cd very_good_coffee_app
    ```
 
