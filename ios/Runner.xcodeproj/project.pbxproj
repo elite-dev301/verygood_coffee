@@ -1,0 +1,5 @@
+# Open iOS project in Xcode
+open ios/Runner.xcworkspace
+
+# Or manually edit deployment target to iOS 12.0+
+# In Xcode: Runner > Deployment Info > iOS Deployment Target: 12.0
